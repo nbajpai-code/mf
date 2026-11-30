@@ -421,8 +421,37 @@ Look for blog posts, tutorials, and other materials that explain the underlying 
 - **HN Score**: 319 | **Comments**: 67
 
 
+
+### 📄 Recent Research Papers
+#### [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)
+- **Authors**: Sohee Yang, Selcuk Gun, Nora Kassner et al.
+- **Published**: 2026-11-27
+- **Summary**: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for...
+
+#### [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)
+- **Authors**: Anqi Li, Yijia Weng, Yang You et al.
+- **Published**: 2026-11-27
+- **Summary**: A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann...
+
+#### [TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks](http://arxiv.org/abs/2611.37954v1)
+- **Authors**: Jacob Lin, Simon Weber, Ronald Clark
+- **Published**: 2026-11-27
+- **Summary**: Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D traj...
+
+
+### 🔥 Trending Technical Content
+#### [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
+- **HN Score**: 146 | **Comments**: 75
+
+#### [AI is now smarter than me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
+- **HN Score**: 172 | **Comments**: 180
+
+#### [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
+- **HN Score**: 1005 | **Comments**: 337
+
+
 ---
 
-**Last Updated**: 2026-02-02
+**Last Updated**: 2026-11-30
 
 **Maintained by**: Mental Food Enthusiasts 🧠✨
