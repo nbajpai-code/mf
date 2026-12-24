@@ -421,8 +421,37 @@ Look for blog posts, tutorials, and other materials that explain the underlying 
 - **HN Score**: 319 | **Comments**: 67
 
 
+
+### 📄 Recent Research Papers
+#### [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](http://arxiv.org/abs/2612.31362v1)
+- **Authors**: Shengqiong Wu, Yu Zhao, Tianjie Ju et al.
+- **Published**: 2026-12-18
+- **Summary**: The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Int...
+
+#### [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)
+- **Authors**: Rui Li, Zexin He, Chengkai Jin et al.
+- **Published**: 2026-12-18
+- **Summary**: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques...
+
+#### [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](http://arxiv.org/abs/2612.31328v1)
+- **Authors**: Ethan Mendes, Syrine Belakaria, Alan Ritter et al.
+- **Published**: 2026-12-18
+- **Summary**: Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottlen...
+
+
+### 🔥 Trending Technical Content
+#### [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
+- **HN Score**: 243 | **Comments**: 80
+
+#### [OpenAI Voyager](https://openai.com/index/voyager/)
+- **HN Score**: 407 | **Comments**: 298
+
+#### [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)
+- **HN Score**: 120 | **Comments**: 101
+
+
 ---
 
-**Last Updated**: 2026-02-02
+**Last Updated**: 2026-12-21
 
 **Maintained by**: Mental Food Enthusiasts 🧠✨
