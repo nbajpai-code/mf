@@ -450,8 +450,37 @@ Look for blog posts, tutorials, and other materials that explain the underlying 
 - **HN Score**: 120 | **Comments**: 101
 
 
+
+### 📄 Recent Research Papers
+#### [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
+- **Authors**: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
+- **Published**: 2026-12-24
+- **Summary**: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...
+
+#### [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)
+- **Authors**: Ying Wu, Boxuan Dong, Heshuai Li et al.
+- **Published**: 2026-12-24
+- **Summary**: Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...
+
+#### [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)
+- **Authors**: Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.
+- **Published**: 2026-12-24
+- **Summary**: World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...
+
+
+### 🔥 Trending Technical Content
+#### [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
+- **HN Score**: 576 | **Comments**: 1563
+
+#### [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
+- **HN Score**: 350 | **Comments**: 161
+
+#### [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- **HN Score**: 645 | **Comments**: 110
+
+
 ---
 
-**Last Updated**: 2026-12-21
+**Last Updated**: 2026-12-28
 
 **Maintained by**: Mental Food Enthusiasts 🧠✨
